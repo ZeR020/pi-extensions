@@ -1,6 +1,6 @@
 # Pi Extensions
 
-**6 extensions** for the [Pi coding agent](https://pi.dev) by [ZeR020](https://github.com/ZeR020).
+**Extensions** for the [Pi coding agent](https://pi.dev) by [ZeR020](https://github.com/ZeR020).
 
 Run the command for the extension you want, or open its repository for setup and examples.
 
