@@ -10,7 +10,7 @@ Run the command for the extension you want, or open its repository for setup and
 
 | Extension | Description & installation | Version | Stars |
 | :--- | :--- | :--- | ---: |
-| [pi-keygate](https://github.com/ZeR020/pi-keygate) | Unified credential router for pi — native API-key and OAuth pools with configurable credit-exhaustion failover, provider adapters, and tabbed TUI.<br>`pi install npm:pi-keygate` | 0.2.3 | 1 |
+| [pi-keygate](https://github.com/ZeR020/pi-keygate) | Unified credential router for pi — native API-key and OAuth pools with configurable credit-exhaustion failover, provider adapters, and tabbed TUI.<br>`pi install npm:pi-keygate` | 0.2.5 | 1 |
 | [pi-river](https://github.com/ZeR020/pi-river) | River.ai provider extension for Pi with live model discovery<br>`pi install npm:pi-river` | 0.3.2 | 1 |
 
 ## Code search
